@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Soc_Core") (type "KiCad") (uri "${KIPRJMOD}/Symbols/Soc_Core.kicad_sym") (options "") (descr ""))
+)
